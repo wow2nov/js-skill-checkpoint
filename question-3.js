@@ -4,7 +4,7 @@ function authenticateUser(username, password) {
   const validUsername = "user123";
   const validPassword = "securepass";
   // เริ่มเขียนโค้ดตรงนี้
-  if(username === "user123" && password === "securepass"){
+  if(username === validUsername && password === validPassword){
     return "Login successful."
   }else{
     return "Login failed. Please check your username and password."
